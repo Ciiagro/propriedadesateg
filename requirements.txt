@@ -1,0 +1,6 @@
+pandas
+folium
+sqlalchemy
+streamlit
+streamlit-folium
+psycopg2-binary
